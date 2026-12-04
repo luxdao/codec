@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/luxfi/codec"
+	"lux.network/codec"
 )
 
 // TagValue is the value the tag must have to be serialized.

@@ -8,7 +8,7 @@ import (
 	"errors"
 	"math"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // Common errors

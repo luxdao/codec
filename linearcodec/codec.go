@@ -8,10 +8,10 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/luxfi/codec"
-	"github.com/luxfi/codec/reflectcodec"
-	"github.com/luxfi/codec/wrappers"
-	"github.com/luxfi/container/bimap"
+	"lux.network/codec"
+	"lux.network/codec/reflectcodec"
+	"lux.network/codec/wrappers"
+	"lux.network/container/bimap"
 )
 
 var (

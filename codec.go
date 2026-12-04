@@ -6,7 +6,7 @@ package codec
 import (
 	"errors"
 
-	"github.com/luxfi/codec/wrappers"
+	"lux.network/codec/wrappers"
 )
 
 // Common codec errors

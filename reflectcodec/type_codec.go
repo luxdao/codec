@@ -11,9 +11,9 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/luxfi/codec"
-	"github.com/luxfi/codec/wrappers"
-	"github.com/luxfi/math/set"
+	"lux.network/codec"
+	"lux.network/codec/wrappers"
+	"lux.network/math/set"
 )
 
 const (
